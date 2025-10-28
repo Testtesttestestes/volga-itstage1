@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Prompt Engineering Showcase",
+  "description": "An interactive web application demonstrating advanced prompt engineering techniques with the Gemini API. It covers prompt optimization, reverse-engineering, reformulation, and hallucination prevention.",
+  "requestFramePermissions": []
+}
